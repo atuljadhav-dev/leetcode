@@ -4,41 +4,43 @@ Automated synchronization of solved LeetCode problems with original completion d
 
 ## 📊 Progress Overview
 
-- **Total Solved:** `280`
-- 🟢 **Easy:** `161`
-- 🟡 **Medium:** `109`
+- **Total Solved:** `291`
+- 🟢 **Easy:** `170`
+- 🟡 **Medium:** `111`
 - 🔴 **Hard:** `10`
 
 ## 🏷️ Topic Summary
 
 | Topic | Solved Count |
 | :--- | :---: |
-| `Array` | 101 |
+| `Array` | 106 |
 | `Database` | 84 |
-| `String` | 51 |
-| `Hash Table` | 46 |
-| `Two Pointers` | 38 |
-| `Math` | 32 |
+| `String` | 52 |
+| `Hash Table` | 47 |
+| `Two Pointers` | 39 |
+| `Math` | 35 |
 | `Sorting` | 30 |
+| `Simulation` | 18 |
 | `Sliding Window` | 17 |
-| `Simulation` | 16 |
-| `Prefix Sum` | 16 |
-| `Binary Search` | 15 |
-| `Linked List` | 14 |
+| `Prefix Sum` | 17 |
+| `Binary Search` | 16 |
+| `Linked List` | 15 |
 | `Dynamic Programming` | 12 |
 | `Stack` | 12 |
 | `Counting` | 9 |
 | `Bit Manipulation` | 7 |
 | `Recursion` | 7 |
 | `Greedy` | 7 |
-| `Matrix` | 6 |
+| `Matrix` | 7 |
 | `Bracket Sequences` | 6 |
 | `Divide and Conquer` | 5 |
 | `Number Theory` | 4 |
+| `Design` | 4 |
 | `Floyd's Cycle Finding Algorithm` | 4 |
 | `Heap (Priority Queue)` | 4 |
 | `Queue` | 3 |
 | `Enumeration` | 3 |
+| `Hash Function` | 2 |
 | `Game Theory` | 2 |
 | `Pigeonhole Principle` | 2 |
 | `Z Algorithm` | 2 |
@@ -48,7 +50,6 @@ Automated synchronization of solved LeetCode problems with original completion d
 | `Counting Sort` | 2 |
 | `Monotonic Queue` | 2 |
 | `Quicksort` | 2 |
-| `Design` | 2 |
 | `Brainteaser` | 1 |
 | `Impartial Game` | 1 |
 | `Memoization` | 1 |
@@ -60,8 +61,8 @@ Automated synchronization of solved LeetCode problems with original completion d
 | `Trie` | 1 |
 | `Union-Find` | 1 |
 | `Radix Sort` | 1 |
+| `Data Stream` | 1 |
 | `Rolling Hash` | 1 |
-| `Hash Function` | 1 |
 | `Range Minimum/Maximum Query` | 1 |
 | `Bubble Sort` | 1 |
 | `Minimax` | 1 |
@@ -86,16 +87,20 @@ Automated synchronization of solved LeetCode problems with original completion d
 | 2747 | [Apply Transform Over Each Element in Array](./apply-transform-over-each-element-in-array/README.md) | Easy | `None` | [apply-transform-over-each-element-in-array/Solution.js](./apply-transform-over-each-element-in-array/Solution.js) |
 | 2734 | [Array Prototype Last](./array-prototype-last/README.md) | Easy | `None` | [array-prototype-last/Solution.js](./array-prototype-last/Solution.js) |
 | 2761 | [Array Reduce Transformation](./array-reduce-transformation/README.md) | Easy | `None` | [array-reduce-transformation/Solution.js](./array-reduce-transformation/Solution.js) |
+| 2805 | [Array Wrapper](./array-wrapper/README.md) | Easy | `None` | [array-wrapper/Solution.js](./array-wrapper/Solution.js) |
 | 1258 | [Article Views I](./article-views-i/README.md) | Easy | `Database` | [article-views-i/Solution.sql](./article-views-i/Solution.sql) |
 | 1390 | [Average Selling Price](./average-selling-price/README.md) | Easy | `Database` | [average-selling-price/Solution.sql](./average-selling-price/Solution.sql) |
 | 1801 | [Average Time of Process per Machine](./average-time-of-process-per-machine/README.md) | Easy | `Database` | [average-time-of-process-per-machine/Solution.sql](./average-time-of-process-per-machine/Solution.sql) |
+| 2542 | [Average Value of Even Numbers That Are Divisible by Three](./average-value-of-even-numbers-that-are-divisible-by-three/README.md) | Easy | `Array`, `Math` | [average-value-of-even-numbers-that-are-divisible-by-three/Solution.py](./average-value-of-even-numbers-that-are-divisible-by-three/Solution.py) |
 | 1734 | [Bank Account Summary II](./bank-account-summary-ii/README.md) | Easy | `Database` | [bank-account-summary-ii/Solution.sql](./bank-account-summary-ii/Solution.sql) |
 | 121 | [Best Time to Buy and Sell Stock](./best-time-to-buy-and-sell-stock/README.md) | Easy | `Array`, `Dynamic Programming` | [best-time-to-buy-and-sell-stock/Solution.py](./best-time-to-buy-and-sell-stock/Solution.py) |
 | 122 | [Best Time to Buy and Sell Stock II](./best-time-to-buy-and-sell-stock-ii/README.md) | Medium | `Array`, `Dynamic Programming`, `Greedy` | [best-time-to-buy-and-sell-stock-ii/Solution.py](./best-time-to-buy-and-sell-stock-ii/Solution.py) |
 | 595 | [Big Countries](./big-countries/README.md) | Easy | `Database` | [big-countries/Solution.sql](./big-countries/Solution.sql) |
 | 619 | [Biggest Single Number](./biggest-single-number/README.md) | Easy | `Database` | [biggest-single-number/Solution.sql](./biggest-single-number/Solution.sql) |
+| 792 | [Binary Search](./binary-search/README.md) | Easy | `Array`, `Binary Search` | [binary-search/Solution.py](./binary-search/Solution.py) |
 | 299 | [Bulls and Cows](./bulls-and-cows/README.md) | Medium | `Hash Table`, `String`, `Counting` | [bulls-and-cows/Solution.py](./bulls-and-cows/Solution.py) |
 | 2024 | [Calculate Special Bonus](./calculate-special-bonus/README.md) | Easy | `Database` | [calculate-special-bonus/Solution.sql](./calculate-special-bonus/Solution.sql) |
+| 2863 | [Calculator with Method Chaining](./calculator-with-method-chaining/README.md) | Easy | `None` | [calculator-with-method-chaining/Solution.js](./calculator-with-method-chaining/Solution.js) |
 | 1523 | [Capital Gain/Loss](./capital-gainloss/README.md) | Medium | `Database` | [capital-gainloss/Solution.sql](./capital-gainloss/Solution.sql) |
 | 3918 | [Check Divisibility by Digit Sum and Product](./check-divisibility-by-digit-sum-and-product/README.md) | Easy | `Math` | [check-divisibility-by-digit-sum-and-product/Solution.py](./check-divisibility-by-digit-sum-and-product/Solution.py) |
 | 2377 | [Check if Number Has Equal Digit Count and Digit Value](./check-if-number-has-equal-digit-count-and-digit-value/README.md) | Easy | `Hash Table`, `String`, `Counting` | [check-if-number-has-equal-digit-count-and-digit-value/Solution.py](./check-if-number-has-equal-digit-count-and-digit-value/Solution.py) |
@@ -129,6 +134,7 @@ Automated synchronization of solved LeetCode problems with original completion d
 | 196 | [Delete Duplicate Emails](./delete-duplicate-emails/README.md) | Easy | `Database` | [delete-duplicate-emails/Solution.sql](./delete-duplicate-emails/Solution.sql) |
 | 184 | [Department Highest Salary](./department-highest-salary/README.md) | Medium | `Database` | [department-highest-salary/Solution.sql](./department-highest-salary/Solution.sql) |
 | 185 | [Department Top Three Salaries](./department-top-three-salaries/README.md) | Hard | `Database` | [department-top-three-salaries/Solution.sql](./department-top-three-salaries/Solution.sql) |
+| 817 | [Design HashMap](./design-hashmap/README.md) | Easy | `Array`, `Hash Table`, `Linked List`, `Design`, `Hash Function` | [design-hashmap/Solution.py](./design-hashmap/Solution.py) |
 | 1195 | [Distribute Candies to People](./distribute-candies-to-people/README.md) | Easy | `Math`, `Simulation` | [distribute-candies-to-people/Solution.py](./distribute-candies-to-people/Solution.py) |
 | 3347 | [Distribute Elements Into Two Arrays I](./distribute-elements-into-two-arrays-i/README.md) | Easy | `Array`, `Simulation` | [distribute-elements-into-two-arrays-i/Solution.py](./distribute-elements-into-two-arrays-i/Solution.py) |
 | 1086 | [Divisor Game](./divisor-game/README.md) | Easy | `Math`, `Dynamic Programming`, `Brainteaser`, `Game Theory`, `Impartial Game` | [divisor-game/Solution.py](./divisor-game/Solution.py) |
@@ -177,6 +183,7 @@ Automated synchronization of solved LeetCode problems with original completion d
 | 1182 | [Game Play Analysis IV](./game-play-analysis-iv/README.md) | Medium | `Database` | [game-play-analysis-iv/Solution.sql](./game-play-analysis-iv/Solution.sql) |
 | 3995 | [GCD of Odd and Even Sums](./gcd-of-odd-and-even-sums/README.md) | Easy | `Math`, `Number Theory` | [gcd-of-odd-and-even-sums/Solution.py](./gcd-of-odd-and-even-sums/Solution.py) |
 | 49 | [Group Anagrams](./group-anagrams/README.md) | Medium | `Array`, `Hash Table`, `String`, `Sorting` | [group-anagrams/Solution.py](./group-anagrams/Solution.py) |
+| 2742 | [Group By](./group-by/README.md) | Medium | `None` | [group-by/Solution.js](./group-by/Solution.js) |
 | 1625 | [Group Sold Products By The Date](./group-sold-products-by-the-date/README.md) | Easy | `Database` | [group-sold-products-by-the-date/Solution.sql](./group-sold-products-by-the-date/Solution.sql) |
 | 374 | [Guess Number Higher or Lower](./guess-number-higher-or-lower/README.md) | Easy | `Binary Search`, `Interactive` | [guess-number-higher-or-lower/Solution.py](./guess-number-higher-or-lower/Solution.py) |
 | 202 | [Happy Number](./happy-number/README.md) | Easy | `Hash Table`, `Math`, `Two Pointers`, `Floyd's Cycle Finding Algorithm` | [happy-number/Solution.py](./happy-number/Solution.py) |
@@ -264,6 +271,7 @@ Automated synchronization of solved LeetCode problems with original completion d
 | 50 | [Pow(x, n)](./powx-n/README.md) | Medium | `Math`, `Recursion` | [powx-n/Solution.py](./powx-n/Solution.py) |
 | 1942 | [Primary Department for Each Employee](./primary-department-for-each-employee/README.md) | Easy | `Database` | [primary-department-for-each-employee/Solution.sql](./primary-department-for-each-employee/Solution.sql) |
 | 238 | [Product of Array Except Self](./product-of-array-except-self/README.md) | Medium | `Array`, `Prefix Sum` | [product-of-array-except-self/Solution.py](./product-of-array-except-self/Solution.py) |
+| 1477 | [Product of the Last K Numbers](./product-of-the-last-k-numbers/README.md) | Medium | `Array`, `Math`, `Design`, `Data Stream`, `Prefix Sum` | [product-of-the-last-k-numbers/Solution.py](./product-of-the-last-k-numbers/Solution.py) |
 | 1278 | [Product Price at a Given Date](./product-price-at-a-given-date/README.md) | Medium | `Database` | [product-price-at-a-given-date/Solution.sql](./product-price-at-a-given-date/Solution.sql) |
 | 1153 | [Product Sales Analysis I](./product-sales-analysis-i/README.md) | Easy | `Database` | [product-sales-analysis-i/Solution.sql](./product-sales-analysis-i/Solution.sql) |
 | 1155 | [Product Sales Analysis III](./product-sales-analysis-iii/README.md) | Medium | `Database` | [product-sales-analysis-iii/Solution.sql](./product-sales-analysis-iii/Solution.sql) |
@@ -285,6 +293,7 @@ Automated synchronization of solved LeetCode problems with original completion d
 | 1078 | [Remove Outermost Parentheses](./remove-outermost-parentheses/README.md) | Easy | `String`, `Stack`, `Bracket Sequences` | [remove-outermost-parentheses/Solution.py](./remove-outermost-parentheses/Solution.py) |
 | 187 | [Repeated DNA Sequences](./repeated-dna-sequences/README.md) | Medium | `Hash Table`, `String`, `Bit Manipulation`, `Sliding Window`, `Rolling Hash`, `Hash Function`, `Z Algorithm`, `Boyer–Moore String-Search Algorithm` | [repeated-dna-sequences/Solution.py](./repeated-dna-sequences/Solution.py) |
 | 1509 | [Replace Employee ID With The Unique Identifier](./replace-employee-id-with-the-unique-identifier/README.md) | Easy | `Database` | [replace-employee-id-with-the-unique-identifier/Solution.sql](./replace-employee-id-with-the-unique-identifier/Solution.sql) |
+| 566 | [Reshape the Matrix](./reshape-the-matrix/README.md) | Easy | `Array`, `Matrix`, `Simulation` | [reshape-the-matrix/Solution.py](./reshape-the-matrix/Solution.py) |
 | 1452 | [Restaurant Growth](./restaurant-growth/README.md) | Medium | `Database` | [restaurant-growth/Solution.sql](./restaurant-growth/Solution.sql) |
 | 2820 | [Return Length of Arguments Passed](./return-length-of-arguments-passed/README.md) | Easy | `None` | [return-length-of-arguments-passed/Solution.js](./return-length-of-arguments-passed/Solution.js) |
 | 3811 | [Reverse Degree of a String](./reverse-degree-of-a-string/README.md) | Easy | `String`, `Simulation` | [reverse-degree-of-a-string/Solution.py](./reverse-degree-of-a-string/Solution.py) |
@@ -295,6 +304,7 @@ Automated synchronization of solved LeetCode problems with original completion d
 | 344 | [Reverse String](./reverse-string/README.md) | Easy | `Two Pointers`, `String` | [reverse-string/Solution.py](./reverse-string/Solution.py) |
 | 345 | [Reverse Vowels of a String](./reverse-vowels-of-a-string/README.md) | Easy | `Two Pointers`, `String` | [reverse-vowels-of-a-string/Solution.py](./reverse-vowels-of-a-string/Solution.py) |
 | 151 | [Reverse Words in a String](./reverse-words-in-a-string/README.md) | Medium | `Two Pointers`, `String` | [reverse-words-in-a-string/Solution.py](./reverse-words-in-a-string/Solution.py) |
+| 557 | [Reverse Words in a String III](./reverse-words-in-a-string-iii/README.md) | Easy | `Two Pointers`, `String` | [reverse-words-in-a-string-iii/Solution.py](./reverse-words-in-a-string-iii/Solution.py) |
 | 197 | [Rising Temperature](./rising-temperature/README.md) | Easy | `Database` | [rising-temperature/Solution.sql](./rising-temperature/Solution.sql) |
 | 48 | [Rotate Image](./rotate-image/README.md) | Medium | `Array`, `Math`, `Matrix` | [rotate-image/Solution.py](./rotate-image/Solution.py) |
 | 61 | [Rotate List](./rotate-list/README.md) | Medium | `Linked List`, `Two Pointers` | [rotate-list/Solution.py](./rotate-list/Solution.py) |
@@ -318,12 +328,14 @@ Automated synchronization of solved LeetCode problems with original completion d
 | 3812 | [Smallest Palindromic Rearrangement I](./smallest-palindromic-rearrangement-i/README.md) | Medium | `String`, `Sorting`, `Counting Sort` | [smallest-palindromic-rearrangement-i/Solution.py](./smallest-palindromic-rearrangement-i/Solution.py) |
 | 4284 | [Smallest Stable Index I](./smallest-stable-index-i/README.md) | Easy | `Array`, `Prefix Sum` | [smallest-stable-index-i/Solution.py](./smallest-stable-index-i/Solution.py) |
 | 4285 | [Smallest Stable Index II](./smallest-stable-index-ii/README.md) | Medium | `Array`, `Prefix Sum` | [smallest-stable-index-ii/Solution.py](./smallest-stable-index-ii/Solution.py) |
+| 2860 | [Sort By](./sort-by/README.md) | Easy | `None` | [sort-by/Solution.js](./sort-by/Solution.js) |
 | 75 | [Sort Colors](./sort-colors/README.md) | Medium | `Array`, `Two Pointers`, `Sorting`, `Quicksort`, `Bubble Sort` | [sort-colors/Solution.py](./sort-colors/Solution.py) |
 | 54 | [Spiral Matrix](./spiral-matrix/README.md) | Medium | `Array`, `Matrix`, `Simulation` | [spiral-matrix/Solution.py](./spiral-matrix/Solution.py) |
 | 59 | [Spiral Matrix II](./spiral-matrix-ii/README.md) | Medium | `Array`, `Matrix`, `Simulation` | [spiral-matrix-ii/Solution.py](./spiral-matrix-ii/Solution.py) |
 | 921 | [Spiral Matrix III](./spiral-matrix-iii/README.md) | Medium | `Array`, `Matrix`, `Simulation` | [spiral-matrix-iii/Solution.py](./spiral-matrix-iii/Solution.py) |
 | 1019 | [Squares of a Sorted Array](./squares-of-a-sorted-array/README.md) | Easy | `Array`, `Two Pointers`, `Sorting` | [squares-of-a-sorted-array/Solution.py](./squares-of-a-sorted-array/Solution.py) |
 | 909 | [Stone Game](./stone-game/README.md) | Medium | `Array`, `Math`, `Dynamic Programming`, `Minimax`, `Game Theory`, `Zero-Sum Game` | [stone-game/Solution.py](./stone-game/Solution.py) |
+| 3625 | [Stone Removal Game](./stone-removal-game/README.md) | Easy | `Math`, `Simulation` | [stone-removal-game/Solution.py](./stone-removal-game/Solution.py) |
 | 1415 | [Students and Examinations](./students-and-examinations/README.md) | Easy | `Database` | [students-and-examinations/Solution.sql](./students-and-examinations/Solution.sql) |
 | 713 | [Subarray Product Less Than K](./subarray-product-less-than-k/README.md) | Medium | `Array`, `Binary Search`, `Sliding Window`, `Prefix Sum` | [subarray-product-less-than-k/Solution.py](./subarray-product-less-than-k/Solution.py) |
 | 560 | [Subarray Sum Equals K](./subarray-sum-equals-k/README.md) | Medium | `Array`, `Hash Table`, `Prefix Sum` | [subarray-sum-equals-k/Solution.py](./subarray-sum-equals-k/Solution.py) |
