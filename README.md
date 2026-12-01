@@ -4,8 +4,8 @@ Automated synchronization of solved LeetCode problems with original completion d
 
 ## 📊 Progress Overview
 
-- **Total Solved:** `291`
-- 🟢 **Easy:** `170`
+- **Total Solved:** `292`
+- 🟢 **Easy:** `171`
 - 🟡 **Medium:** `111`
 - 🔴 **Hard:** `10`
 
@@ -13,10 +13,10 @@ Automated synchronization of solved LeetCode problems with original completion d
 
 | Topic | Solved Count |
 | :--- | :---: |
-| `Array` | 106 |
+| `Array` | 107 |
 | `Database` | 84 |
 | `String` | 52 |
-| `Hash Table` | 47 |
+| `Hash Table` | 48 |
 | `Two Pointers` | 39 |
 | `Math` | 35 |
 | `Sorting` | 30 |
@@ -358,6 +358,7 @@ Automated synchronization of solved LeetCode problems with original completion d
 | 262 | [Trips and Users](./trips-and-users/README.md) | Hard | `Database` | [trips-and-users/Solution.sql](./trips-and-users/Solution.sql) |
 | 1 | [Two Sum](./two-sum/README.md) | Easy | `Array`, `Hash Table` | [two-sum/Solution.py](./two-sum/Solution.py) |
 | 167 | [Two Sum II - Input Array Is Sorted](./two-sum-ii-input-array-is-sorted/README.md) | Medium | `Array`, `Two Pointers`, `Binary Search` | [two-sum-ii-input-array-is-sorted/Solution.py](./two-sum-ii-input-array-is-sorted/Solution.py) |
+| 1319 | [Unique Number of Occurrences](./unique-number-of-occurrences/README.md) | Easy | `Array`, `Hash Table` | [unique-number-of-occurrences/Solution.py](./unique-number-of-occurrences/Solution.py) |
 | 1245 | [User Activity for the Past 30 Days I](./user-activity-for-the-past-30-days-i/README.md) | Easy | `Database` | [user-activity-for-the-past-30-days-i/Solution.sql](./user-activity-for-the-past-30-days-i/Solution.sql) |
 | 242 | [Valid Anagram](./valid-anagram/README.md) | Easy | `Hash Table`, `String`, `Sorting` | [valid-anagram/Solution.py](./valid-anagram/Solution.py) |
 | 125 | [Valid Palindrome](./valid-palindrome/README.md) | Easy | `Two Pointers`, `String` | [valid-palindrome/Solution.py](./valid-palindrome/Solution.py) |
