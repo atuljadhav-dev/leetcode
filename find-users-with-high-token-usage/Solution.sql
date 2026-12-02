@@ -1,0 +1,2 @@
+# Write your MySQL query statement below
+SELECT user_id,COUNT(*) as prompt_count,ROUND(AVG(TOKENS),2) as avg_tokens FROM PROMPTS GROUP BY USER_ID HAVING COUNT(*)>2 AND MAX(TOKENS)>AVG_TOKENS ORDER BY AVG(TOKENS) DESC ;
