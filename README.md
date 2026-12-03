@@ -4,8 +4,8 @@ Automated synchronization of solved LeetCode problems with original completion d
 
 ## 📊 Progress Overview
 
-- **Total Solved:** `292`
-- 🟢 **Easy:** `171`
+- **Total Solved:** `294`
+- 🟢 **Easy:** `173`
 - 🟡 **Medium:** `111`
 - 🔴 **Hard:** `10`
 
@@ -13,7 +13,7 @@ Automated synchronization of solved LeetCode problems with original completion d
 
 | Topic | Solved Count |
 | :--- | :---: |
-| `Array` | 107 |
+| `Array` | 108 |
 | `Database` | 84 |
 | `String` | 52 |
 | `Hash Table` | 48 |
@@ -131,6 +131,7 @@ Automated synchronization of solved LeetCode problems with original completion d
 | 1135 | [Customers Who Bought All Products](./customers-who-bought-all-products/README.md) | Medium | `Database` | [customers-who-bought-all-products/Solution.sql](./customers-who-bought-all-products/Solution.sql) |
 | 183 | [Customers Who Never Order](./customers-who-never-order/README.md) | Easy | `Database` | [customers-who-never-order/Solution.sql](./customers-who-never-order/Solution.sql) |
 | 1837 | [Daily Leads and Partners](./daily-leads-and-partners/README.md) | Easy | `Database` | [daily-leads-and-partners/Solution.sql](./daily-leads-and-partners/Solution.sql) |
+| 1241 | [Decompress Run-Length Encoded List](./decompress-run-length-encoded-list/README.md) | Easy | `Array` | [decompress-run-length-encoded-list/Solution.py](./decompress-run-length-encoded-list/Solution.py) |
 | 196 | [Delete Duplicate Emails](./delete-duplicate-emails/README.md) | Easy | `Database` | [delete-duplicate-emails/Solution.sql](./delete-duplicate-emails/Solution.sql) |
 | 184 | [Department Highest Salary](./department-highest-salary/README.md) | Medium | `Database` | [department-highest-salary/Solution.sql](./department-highest-salary/Solution.sql) |
 | 185 | [Department Top Three Salaries](./department-top-three-salaries/README.md) | Hard | `Database` | [department-top-three-salaries/Solution.sql](./department-top-three-salaries/Solution.sql) |
@@ -171,6 +172,7 @@ Automated synchronization of solved LeetCode problems with original completion d
 | 1833 | [Find the Highest Altitude](./find-the-highest-altitude/README.md) | Easy | `Array`, `Prefix Sum` | [find-the-highest-altitude/Solution.py](./find-the-highest-altitude/Solution.py) |
 | 28 | [Find the Index of the First Occurrence in a String](./find-the-index-of-the-first-occurrence-in-a-string/README.md) | Easy | `Two Pointers`, `String`, `String Matching`, `Z Algorithm`, `Knuth–Morris–Pratt Algorithm`, `Boyer–Moore String-Search Algorithm` | [find-the-index-of-the-first-occurrence-in-a-string/Solution.py](./find-the-index-of-the-first-occurrence-in-a-string/Solution.py) |
 | 1892 | [Find Total Time Spent by Each Employee](./find-total-time-spent-by-each-employee/README.md) | Easy | `Database` | [find-total-time-spent-by-each-employee/Solution.sql](./find-total-time-spent-by-each-employee/Solution.sql) |
+| 4195 | [Find Users with High Token Usage](./find-users-with-high-token-usage/README.md) | Easy | `None` | [find-users-with-high-token-usage/Solution.sql](./find-users-with-high-token-usage/Solution.sql) |
 | 1664 | [Find Users With Valid E-Mails](./find-users-with-valid-e-mails/README.md) | Easy | `Database` | [find-users-with-valid-e-mails/Solution.sql](./find-users-with-valid-e-mails/Solution.sql) |
 | 3782 | [Find Valid Emails](./find-valid-emails/README.md) | Easy | `Database` | [find-valid-emails/Solution.sql](./find-valid-emails/Solution.sql) |
 | 387 | [First Unique Character in a String](./first-unique-character-in-a-string/README.md) | Easy | `Hash Table`, `String`, `Queue`, `Counting` | [first-unique-character-in-a-string/Solution.py](./first-unique-character-in-a-string/Solution.py) |
