@@ -4,33 +4,33 @@ Automated synchronization of solved LeetCode problems with original completion d
 
 ## 📊 Progress Overview
 
-- **Total Solved:** `294`
-- 🟢 **Easy:** `173`
-- 🟡 **Medium:** `111`
+- **Total Solved:** `301`
+- 🟢 **Easy:** `177`
+- 🟡 **Medium:** `114`
 - 🔴 **Hard:** `10`
 
 ## 🏷️ Topic Summary
 
 | Topic | Solved Count |
 | :--- | :---: |
-| `Array` | 108 |
+| `Array` | 110 |
 | `Database` | 84 |
-| `String` | 52 |
-| `Hash Table` | 48 |
-| `Two Pointers` | 39 |
-| `Math` | 35 |
+| `String` | 55 |
+| `Hash Table` | 49 |
+| `Two Pointers` | 40 |
+| `Math` | 37 |
 | `Sorting` | 30 |
-| `Simulation` | 18 |
+| `Simulation` | 20 |
+| `Prefix Sum` | 18 |
+| `Binary Search` | 17 |
 | `Sliding Window` | 17 |
-| `Prefix Sum` | 17 |
-| `Binary Search` | 16 |
 | `Linked List` | 15 |
+| `Stack` | 13 |
 | `Dynamic Programming` | 12 |
-| `Stack` | 12 |
 | `Counting` | 9 |
+| `Greedy` | 8 |
 | `Bit Manipulation` | 7 |
 | `Recursion` | 7 |
-| `Greedy` | 7 |
 | `Matrix` | 7 |
 | `Bracket Sequences` | 6 |
 | `Divide and Conquer` | 5 |
@@ -65,6 +65,7 @@ Automated synchronization of solved LeetCode problems with original completion d
 | `Rolling Hash` | 1 |
 | `Range Minimum/Maximum Query` | 1 |
 | `Bubble Sort` | 1 |
+| `Newton's Method` | 1 |
 | `Minimax` | 1 |
 | `Zero-Sum Game` | 1 |
 | `Quickselect` | 1 |
@@ -175,6 +176,7 @@ Automated synchronization of solved LeetCode problems with original completion d
 | 4195 | [Find Users with High Token Usage](./find-users-with-high-token-usage/README.md) | Easy | `None` | [find-users-with-high-token-usage/Solution.sql](./find-users-with-high-token-usage/Solution.sql) |
 | 1664 | [Find Users With Valid E-Mails](./find-users-with-valid-e-mails/README.md) | Easy | `Database` | [find-users-with-valid-e-mails/Solution.sql](./find-users-with-valid-e-mails/Solution.sql) |
 | 3782 | [Find Valid Emails](./find-valid-emails/README.md) | Easy | `Database` | [find-valid-emails/Solution.sql](./find-valid-emails/Solution.sql) |
+| 4264 | [First Matching Character From Both Ends](./first-matching-character-from-both-ends/README.md) | Easy | `Two Pointers`, `String` | [first-matching-character-from-both-ends/Solution.py](./first-matching-character-from-both-ends/Solution.py) |
 | 387 | [First Unique Character in a String](./first-unique-character-in-a-string/README.md) | Easy | `Hash Table`, `String`, `Queue`, `Counting` | [first-unique-character-in-a-string/Solution.py](./first-unique-character-in-a-string/Solution.py) |
 | 1811 | [Fix Names in a Table](./fix-names-in-a-table/README.md) | Easy | `Database` | [fix-names-in-a-table/Solution.sql](./fix-names-in-a-table/Solution.sql) |
 | 412 | [Fizz Buzz](./fizz-buzz/README.md) | Easy | `Math`, `String`, `Simulation` | [fizz-buzz/Solution.py](./fizz-buzz/Solution.py) |
@@ -184,6 +186,7 @@ Automated synchronization of solved LeetCode problems with original completion d
 | 1179 | [Game Play Analysis I](./game-play-analysis-i/README.md) | Easy | `Database` | [game-play-analysis-i/Solution.sql](./game-play-analysis-i/Solution.sql) |
 | 1182 | [Game Play Analysis IV](./game-play-analysis-iv/README.md) | Medium | `Database` | [game-play-analysis-iv/Solution.sql](./game-play-analysis-iv/Solution.sql) |
 | 3995 | [GCD of Odd and Even Sums](./gcd-of-odd-and-even-sums/README.md) | Easy | `Math`, `Number Theory` | [gcd-of-odd-and-even-sums/Solution.py](./gcd-of-odd-and-even-sums/Solution.py) |
+| 2775 | [Generate Fibonacci Sequence](./generate-fibonacci-sequence/README.md) | Easy | `None` | [generate-fibonacci-sequence/Solution.js](./generate-fibonacci-sequence/Solution.js) |
 | 49 | [Group Anagrams](./group-anagrams/README.md) | Medium | `Array`, `Hash Table`, `String`, `Sorting` | [group-anagrams/Solution.py](./group-anagrams/Solution.py) |
 | 2742 | [Group By](./group-by/README.md) | Medium | `None` | [group-by/Solution.js](./group-by/Solution.js) |
 | 1625 | [Group Sold Products By The Date](./group-sold-products-by-the-date/README.md) | Easy | `Database` | [group-sold-products-by-the-date/Solution.sql](./group-sold-products-by-the-date/Solution.sql) |
@@ -244,9 +247,11 @@ Automated synchronization of solved LeetCode problems with original completion d
 | 908 | [Middle of the Linked List](./middle-of-the-linked-list/README.md) | Easy | `Linked List`, `Two Pointers` | [middle-of-the-linked-list/Solution.py](./middle-of-the-linked-list/Solution.py) |
 | 155 | [Min Stack](./min-stack/README.md) | Medium | `Stack`, `Design` | [min-stack/Solution.py](./min-stack/Solution.py) |
 | 957 | [Minimum Add to Make Parentheses Valid](./minimum-add-to-make-parentheses-valid/README.md) | Medium | `String`, `Stack`, `Greedy`, `Bracket Sequences` | [minimum-add-to-make-parentheses-valid/Solution.py](./minimum-add-to-make-parentheses-valid/Solution.py) |
+| 2342 | [Minimum Average Difference](./minimum-average-difference/README.md) | Medium | `Array`, `Prefix Sum` | [minimum-average-difference/Solution.py](./minimum-average-difference/Solution.py) |
 | 2634 | [Minimum Common Value](./minimum-common-value/README.md) | Easy | `Array`, `Hash Table`, `Two Pointers`, `Binary Search` | [minimum-common-value/Solution.py](./minimum-common-value/Solution.py) |
 | 1975 | [Minimum Distance to the Target Element](./minimum-distance-to-the-target-element/README.md) | Easy | `Array` | [minimum-distance-to-the-target-element/Solution.py](./minimum-distance-to-the-target-element/Solution.py) |
 | 1648 | [Minimum Insertions to Balance a Parentheses String](./minimum-insertions-to-balance-a-parentheses-string/README.md) | Medium | `String`, `Stack`, `Greedy`, `Bracket Sequences` | [minimum-insertions-to-balance-a-parentheses-string/Solution.py](./minimum-insertions-to-balance-a-parentheses-string/Solution.py) |
+| 3275 | [Minimum Number of Pushes to Type Word I](./minimum-number-of-pushes-to-type-word-i/README.md) | Easy | `Math`, `String`, `Greedy` | [minimum-number-of-pushes-to-type-word-i/Solution.py](./minimum-number-of-pushes-to-type-word-i/Solution.py) |
 | 4199 | [Minimum Prefix Removal to Make Array Strictly Increasing](./minimum-prefix-removal-to-make-array-strictly-increasing/README.md) | Medium | `Array` | [minimum-prefix-removal-to-make-array-strictly-increasing/Solution.py](./minimum-prefix-removal-to-make-array-strictly-increasing/Solution.py) |
 | 209 | [Minimum Size Subarray Sum](./minimum-size-subarray-sum/README.md) | Medium | `Array`, `Binary Search`, `Sliding Window`, `Prefix Sum` | [minimum-size-subarray-sum/Solution.py](./minimum-size-subarray-sum/Solution.py) |
 | 76 | [Minimum Window Substring](./minimum-window-substring/README.md) | Hard | `Hash Table`, `String`, `Sliding Window` | [minimum-window-substring/Solution.py](./minimum-window-substring/Solution.py) |
@@ -294,9 +299,11 @@ Automated synchronization of solved LeetCode problems with original completion d
 | 19 | [Remove Nth Node From End of List](./remove-nth-node-from-end-of-list/README.md) | Medium | `Linked List`, `Two Pointers` | [remove-nth-node-from-end-of-list/Solution.py](./remove-nth-node-from-end-of-list/Solution.py) |
 | 1078 | [Remove Outermost Parentheses](./remove-outermost-parentheses/README.md) | Easy | `String`, `Stack`, `Bracket Sequences` | [remove-outermost-parentheses/Solution.py](./remove-outermost-parentheses/Solution.py) |
 | 187 | [Repeated DNA Sequences](./repeated-dna-sequences/README.md) | Medium | `Hash Table`, `String`, `Bit Manipulation`, `Sliding Window`, `Rolling Hash`, `Hash Function`, `Z Algorithm`, `Boyer–Moore String-Search Algorithm` | [repeated-dna-sequences/Solution.py](./repeated-dna-sequences/Solution.py) |
+| 2388 | [Replace Elements in an Array](./replace-elements-in-an-array/README.md) | Medium | `Array`, `Hash Table`, `Simulation` | [replace-elements-in-an-array/Solution.py](./replace-elements-in-an-array/Solution.py) |
 | 1509 | [Replace Employee ID With The Unique Identifier](./replace-employee-id-with-the-unique-identifier/README.md) | Easy | `Database` | [replace-employee-id-with-the-unique-identifier/Solution.sql](./replace-employee-id-with-the-unique-identifier/Solution.sql) |
 | 566 | [Reshape the Matrix](./reshape-the-matrix/README.md) | Easy | `Array`, `Matrix`, `Simulation` | [reshape-the-matrix/Solution.py](./reshape-the-matrix/Solution.py) |
 | 1452 | [Restaurant Growth](./restaurant-growth/README.md) | Medium | `Database` | [restaurant-growth/Solution.sql](./restaurant-growth/Solution.sql) |
+| 3860 | [Resulting String After Adjacent Removals](./resulting-string-after-adjacent-removals/README.md) | Medium | `String`, `Stack`, `Simulation` | [resulting-string-after-adjacent-removals/Solution.py](./resulting-string-after-adjacent-removals/Solution.py) |
 | 2820 | [Return Length of Arguments Passed](./return-length-of-arguments-passed/README.md) | Easy | `None` | [return-length-of-arguments-passed/Solution.js](./return-length-of-arguments-passed/Solution.js) |
 | 3811 | [Reverse Degree of a String](./reverse-degree-of-a-string/README.md) | Easy | `String`, `Simulation` | [reverse-degree-of-a-string/Solution.py](./reverse-degree-of-a-string/Solution.py) |
 | 206 | [Reverse Linked List](./reverse-linked-list/README.md) | Easy | `Linked List`, `Recursion` | [reverse-linked-list/Solution.py](./reverse-linked-list/Solution.py) |
@@ -335,6 +342,7 @@ Automated synchronization of solved LeetCode problems with original completion d
 | 54 | [Spiral Matrix](./spiral-matrix/README.md) | Medium | `Array`, `Matrix`, `Simulation` | [spiral-matrix/Solution.py](./spiral-matrix/Solution.py) |
 | 59 | [Spiral Matrix II](./spiral-matrix-ii/README.md) | Medium | `Array`, `Matrix`, `Simulation` | [spiral-matrix-ii/Solution.py](./spiral-matrix-ii/Solution.py) |
 | 921 | [Spiral Matrix III](./spiral-matrix-iii/README.md) | Medium | `Array`, `Matrix`, `Simulation` | [spiral-matrix-iii/Solution.py](./spiral-matrix-iii/Solution.py) |
+| 69 | [Sqrt(x)](./sqrtx/README.md) | Easy | `Math`, `Binary Search`, `Newton's Method` | [sqrtx/Solution.py](./sqrtx/Solution.py) |
 | 1019 | [Squares of a Sorted Array](./squares-of-a-sorted-array/README.md) | Easy | `Array`, `Two Pointers`, `Sorting` | [squares-of-a-sorted-array/Solution.py](./squares-of-a-sorted-array/Solution.py) |
 | 909 | [Stone Game](./stone-game/README.md) | Medium | `Array`, `Math`, `Dynamic Programming`, `Minimax`, `Game Theory`, `Zero-Sum Game` | [stone-game/Solution.py](./stone-game/Solution.py) |
 | 3625 | [Stone Removal Game](./stone-removal-game/README.md) | Easy | `Math`, `Simulation` | [stone-removal-game/Solution.py](./stone-removal-game/Solution.py) |
