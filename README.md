@@ -4,27 +4,27 @@ Automated synchronization of solved LeetCode problems with original completion d
 
 ## 📊 Progress Overview
 
-- **Total Solved:** `301`
-- 🟢 **Easy:** `177`
-- 🟡 **Medium:** `114`
+- **Total Solved:** `306`
+- 🟢 **Easy:** `179`
+- 🟡 **Medium:** `117`
 - 🔴 **Hard:** `10`
 
 ## 🏷️ Topic Summary
 
 | Topic | Solved Count |
 | :--- | :---: |
-| `Array` | 110 |
+| `Array` | 112 |
 | `Database` | 84 |
-| `String` | 55 |
+| `String` | 56 |
 | `Hash Table` | 49 |
-| `Two Pointers` | 40 |
-| `Math` | 37 |
+| `Two Pointers` | 42 |
+| `Math` | 38 |
 | `Sorting` | 30 |
-| `Simulation` | 20 |
+| `Simulation` | 22 |
 | `Prefix Sum` | 18 |
 | `Binary Search` | 17 |
 | `Sliding Window` | 17 |
-| `Linked List` | 15 |
+| `Linked List` | 16 |
 | `Stack` | 13 |
 | `Dynamic Programming` | 12 |
 | `Counting` | 9 |
@@ -132,6 +132,7 @@ Automated synchronization of solved LeetCode problems with original completion d
 | 1135 | [Customers Who Bought All Products](./customers-who-bought-all-products/README.md) | Medium | `Database` | [customers-who-bought-all-products/Solution.sql](./customers-who-bought-all-products/Solution.sql) |
 | 183 | [Customers Who Never Order](./customers-who-never-order/README.md) | Easy | `Database` | [customers-who-never-order/Solution.sql](./customers-who-never-order/Solution.sql) |
 | 1837 | [Daily Leads and Partners](./daily-leads-and-partners/README.md) | Easy | `Database` | [daily-leads-and-partners/Solution.sql](./daily-leads-and-partners/Solution.sql) |
+| 1289 | [Day of the Week](./day-of-the-week/README.md) | Easy | `Math` | [day-of-the-week/Solution.py](./day-of-the-week/Solution.py) |
 | 1241 | [Decompress Run-Length Encoded List](./decompress-run-length-encoded-list/README.md) | Easy | `Array` | [decompress-run-length-encoded-list/Solution.py](./decompress-run-length-encoded-list/Solution.py) |
 | 196 | [Delete Duplicate Emails](./delete-duplicate-emails/README.md) | Easy | `Database` | [delete-duplicate-emails/Solution.sql](./delete-duplicate-emails/Solution.sql) |
 | 184 | [Department Highest Salary](./department-highest-salary/README.md) | Medium | `Database` | [department-highest-salary/Solution.sql](./department-highest-salary/Solution.sql) |
@@ -299,6 +300,7 @@ Automated synchronization of solved LeetCode problems with original completion d
 | 19 | [Remove Nth Node From End of List](./remove-nth-node-from-end-of-list/README.md) | Medium | `Linked List`, `Two Pointers` | [remove-nth-node-from-end-of-list/Solution.py](./remove-nth-node-from-end-of-list/Solution.py) |
 | 1078 | [Remove Outermost Parentheses](./remove-outermost-parentheses/README.md) | Easy | `String`, `Stack`, `Bracket Sequences` | [remove-outermost-parentheses/Solution.py](./remove-outermost-parentheses/Solution.py) |
 | 187 | [Repeated DNA Sequences](./repeated-dna-sequences/README.md) | Medium | `Hash Table`, `String`, `Bit Manipulation`, `Sliding Window`, `Rolling Hash`, `Hash Function`, `Z Algorithm`, `Boyer–Moore String-Search Algorithm` | [repeated-dna-sequences/Solution.py](./repeated-dna-sequences/Solution.py) |
+| 1954 | [Replace All Digits with Characters](./replace-all-digits-with-characters/README.md) | Easy | `String` | [replace-all-digits-with-characters/Solution.py](./replace-all-digits-with-characters/Solution.py) |
 | 2388 | [Replace Elements in an Array](./replace-elements-in-an-array/README.md) | Medium | `Array`, `Hash Table`, `Simulation` | [replace-elements-in-an-array/Solution.py](./replace-elements-in-an-array/Solution.py) |
 | 1509 | [Replace Employee ID With The Unique Identifier](./replace-employee-id-with-the-unique-identifier/README.md) | Easy | `Database` | [replace-employee-id-with-the-unique-identifier/Solution.sql](./replace-employee-id-with-the-unique-identifier/Solution.sql) |
 | 566 | [Reshape the Matrix](./reshape-the-matrix/README.md) | Easy | `Array`, `Matrix`, `Simulation` | [reshape-the-matrix/Solution.py](./reshape-the-matrix/Solution.py) |
@@ -355,6 +357,7 @@ Automated synchronization of solved LeetCode problems with original completion d
 | 2844 | [Sum of Squares of Special Elements ](./sum-of-squares-of-special-elements/README.md) | Easy | `Array`, `Enumeration` | [sum-of-squares-of-special-elements/Solution.py](./sum-of-squares-of-special-elements/Solution.py) |
 | 228 | [Summary Ranges](./summary-ranges/README.md) | Easy | `Array` | [summary-ranges/Solution.py](./summary-ranges/Solution.py) |
 | 627 | [Swap Sex of Employees](./swap-sex-of-employees/README.md) | Easy | `Database` | [swap-sex-of-employees/Solution.sql](./swap-sex-of-employees/Solution.sql) |
+| 528 | [Swapping Nodes in a Linked List](./swapping-nodes-in-a-linked-list/README.md) | Medium | `Linked List`, `Two Pointers` | [swapping-nodes-in-a-linked-list/Solution.py](./swapping-nodes-in-a-linked-list/Solution.py) |
 | 2041 | [The Latest Login in 2020](./the-latest-login-in-2020/README.md) | Easy | `Database` | [the-latest-login-in-2020/Solution.sql](./the-latest-login-in-2020/Solution.sql) |
 | 1882 | [The Number of Employees Which Report to Each Employee](./the-number-of-employees-which-report-to-each-employee/README.md) | Easy | `Database` | [the-number-of-employees-which-report-to-each-employee/Solution.sql](./the-number-of-employees-which-report-to-each-employee/Solution.sql) |
 | 414 | [Third Maximum Number](./third-maximum-number/README.md) | Easy | `Array`, `Sorting` | [third-maximum-number/Solution.py](./third-maximum-number/Solution.py) |
@@ -374,5 +377,7 @@ Automated synchronization of solved LeetCode problems with original completion d
 | 125 | [Valid Palindrome](./valid-palindrome/README.md) | Easy | `Two Pointers`, `String` | [valid-palindrome/Solution.py](./valid-palindrome/Solution.py) |
 | 20 | [Valid Parentheses](./valid-parentheses/README.md) | Easy | `String`, `Stack`, `Bracket Sequences` | [valid-parentheses/Solution.py](./valid-parentheses/Solution.py) |
 | 990 | [Verifying an Alien Dictionary](./verifying-an-alien-dictionary/README.md) | Easy | `Array`, `Hash Table`, `String` | [verifying-an-alien-dictionary/Solution.py](./verifying-an-alien-dictionary/Solution.py) |
+| 1310 | [Watering Plants](./watering-plants/README.md) | Medium | `Array`, `Simulation` | [watering-plants/Solution.py](./watering-plants/Solution.py) |
+| 2228 | [Watering Plants II](./watering-plants-ii/README.md) | Medium | `Array`, `Two Pointers`, `Simulation` | [watering-plants-ii/Solution.py](./watering-plants-ii/Solution.py) |
 | 290 | [Word Pattern](./word-pattern/README.md) | Easy | `Hash Table`, `String` | [word-pattern/Solution.py](./word-pattern/Solution.py) |
 | 6 | [Zigzag Conversion](./zigzag-conversion/README.md) | Medium | `String` | [zigzag-conversion/Solution.py](./zigzag-conversion/Solution.py) |
