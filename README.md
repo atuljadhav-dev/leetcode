@@ -4,21 +4,21 @@ Automated synchronization of solved LeetCode problems with original completion d
 
 ## 📊 Progress Overview
 
-- **Total Solved:** `306`
-- 🟢 **Easy:** `179`
-- 🟡 **Medium:** `117`
+- **Total Solved:** `310`
+- 🟢 **Easy:** `182`
+- 🟡 **Medium:** `118`
 - 🔴 **Hard:** `10`
 
 ## 🏷️ Topic Summary
 
 | Topic | Solved Count |
 | :--- | :---: |
-| `Array` | 112 |
+| `Array` | 113 |
 | `Database` | 84 |
-| `String` | 56 |
+| `String` | 60 |
 | `Hash Table` | 49 |
-| `Two Pointers` | 42 |
-| `Math` | 38 |
+| `Two Pointers` | 43 |
+| `Math` | 40 |
 | `Sorting` | 30 |
 | `Simulation` | 22 |
 | `Prefix Sum` | 18 |
@@ -27,9 +27,9 @@ Automated synchronization of solved LeetCode problems with original completion d
 | `Linked List` | 16 |
 | `Stack` | 13 |
 | `Dynamic Programming` | 12 |
+| `Greedy` | 9 |
 | `Counting` | 9 |
-| `Greedy` | 8 |
-| `Bit Manipulation` | 7 |
+| `Bit Manipulation` | 8 |
 | `Recursion` | 7 |
 | `Matrix` | 7 |
 | `Bracket Sequences` | 6 |
@@ -150,6 +150,8 @@ Automated synchronization of solved LeetCode problems with original completion d
 | 4052 | [Equal Score Substrings](./equal-score-substrings/README.md) | Easy | `String`, `Prefix Sum` | [equal-score-substrings/Solution.py](./equal-score-substrings/Solution.py) |
 | 150 | [Evaluate Reverse Polish Notation](./evaluate-reverse-polish-notation/README.md) | Medium | `Array`, `Math`, `Stack` | [evaluate-reverse-polish-notation/Solution.py](./evaluate-reverse-polish-notation/Solution.py) |
 | 1934 | [Evaluate the Bracket Pairs of a String](./evaluate-the-bracket-pairs-of-a-string/README.md) | Medium | `Array`, `Hash Table`, `String` | [evaluate-the-bracket-pairs-of-a-string/Solution.py](./evaluate-the-bracket-pairs-of-a-string/Solution.py) |
+| 171 | [Excel Sheet Column Number](./excel-sheet-column-number/README.md) | Easy | `Math`, `String` | [excel-sheet-column-number/Solution.py](./excel-sheet-column-number/Solution.py) |
+| 168 | [Excel Sheet Column Title](./excel-sheet-column-title/README.md) | Easy | `Math`, `String` | [excel-sheet-column-title/Solution.py](./excel-sheet-column-title/Solution.py) |
 | 626 | [Exchange Seats](./exchange-seats/README.md) | Medium | `Database` | [exchange-seats/Solution.sql](./exchange-seats/Solution.sql) |
 | 1013 | [Fibonacci Number](./fibonacci-number/README.md) | Easy | `Math`, `Dynamic Programming`, `Recursion`, `Memoization` | [fibonacci-number/Solution.py](./fibonacci-number/Solution.py) |
 | 2746 | [Filter Elements from Array](./filter-elements-from-array/README.md) | Easy | `None` | [filter-elements-from-array/Solution.js](./filter-elements-from-array/Solution.js) |
@@ -160,6 +162,7 @@ Automated synchronization of solved LeetCode problems with original completion d
 | 3932 | [Find COVID Recovery Patients](./find-covid-recovery-patients/README.md) | Medium | `Database` | [find-covid-recovery-patients/Solution.sql](./find-covid-recovery-patients/Solution.sql) |
 | 584 | [Find Customer Referee](./find-customer-referee/README.md) | Easy | `Database` | [find-customer-referee/Solution.sql](./find-customer-referee/Solution.sql) |
 | 34 | [Find First and Last Position of Element in Sorted Array](./find-first-and-last-position-of-element-in-sorted-array/README.md) | Medium | `Array`, `Binary Search` | [find-first-and-last-position-of-element-in-sorted-array/Solution.py](./find-first-and-last-position-of-element-in-sorted-array/Solution.py) |
+| 2231 | [Find First Palindromic String in the Array](./find-first-palindromic-string-in-the-array/README.md) | Easy | `Array`, `Two Pointers`, `String` | [find-first-palindromic-string-in-the-array/Solution.py](./find-first-palindromic-string-in-the-array/Solution.py) |
 | 1877 | [Find Followers Count](./find-followers-count/README.md) | Easy | `Database` | [find-followers-count/Solution.sql](./find-followers-count/Solution.sql) |
 | 4091 | [Find Golden Hour Customers](./find-golden-hour-customers/README.md) | Medium | `None` | [find-golden-hour-customers/Solution.sql](./find-golden-hour-customers/Solution.sql) |
 | 2106 | [Find Greatest Common Divisor of Array](./find-greatest-common-divisor-of-array/README.md) | Easy | `Array`, `Math`, `Number Theory`, `Euclidean Algorithm`, `Greatest Common Divisor` | [find-greatest-common-divisor-of-array/Solution.py](./find-greatest-common-divisor-of-array/Solution.py) |
@@ -225,6 +228,7 @@ Automated synchronization of solved LeetCode problems with original completion d
 | 1849 | [Maximum Absolute Sum of Any Subarray](./maximum-absolute-sum-of-any-subarray/README.md) | Medium | `Array`, `Dynamic Programming` | [maximum-absolute-sum-of-any-subarray/Solution.py](./maximum-absolute-sum-of-any-subarray/Solution.py) |
 | 4078 | [Maximum Alternating Sum of Squares](./maximum-alternating-sum-of-squares/README.md) | Medium | `Array`, `Greedy`, `Sorting` | [maximum-alternating-sum-of-squares/Solution.py](./maximum-alternating-sum-of-squares/Solution.py) |
 | 643 | [Maximum Average Subarray I](./maximum-average-subarray-i/README.md) | Easy | `Array`, `Sliding Window` | [maximum-average-subarray-i/Solution.py](./maximum-average-subarray-i/Solution.py) |
+| 4044 | [Maximum Bitwise XOR After Rearrangement](./maximum-bitwise-xor-after-rearrangement/README.md) | Medium | `String`, `Greedy`, `Bit Manipulation` | [maximum-bitwise-xor-after-rearrangement/Solution.py](./maximum-bitwise-xor-after-rearrangement/Solution.py) |
 | 1968 | [Maximum Building Height](./maximum-building-height/README.md) | Hard | `Array`, `Math`, `Sorting` | [maximum-building-height/Solution.py](./maximum-building-height/Solution.py) |
 | 164 | [Maximum Gap](./maximum-gap/README.md) | Medium | `Array`, `Sorting`, `Bucket Sort`, `Radix Sort`, `Pigeonhole Principle` | [maximum-gap/Solution.py](./maximum-gap/Solution.py) |
 | 1961 | [Maximum Ice Cream Bars](./maximum-ice-cream-bars/README.md) | Medium | `Array`, `Greedy`, `Sorting`, `Counting Sort` | [maximum-ice-cream-bars/Solution.py](./maximum-ice-cream-bars/Solution.py) |
